@@ -29,3 +29,5 @@ To **Run**:
   
 Possible arguments:  
 > node vina_discord_authenticator.js --config=my_other_config.json --ranks=my_other_ranks.json  
+  
+You are ready to configure the node!  
