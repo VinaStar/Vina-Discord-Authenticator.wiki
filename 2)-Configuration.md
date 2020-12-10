@@ -58,5 +58,7 @@ Open 'Node/configs/ranks.json' in a text-editor:
 ## Setting text/languages
 Open 'Node/configs/locale-en.json' in a text-editor:  
   
-
+You can create new language file by copying locale-en.json and replacing -en with your language code.  
+To use a different language file change the locale setting in your config.json  
+![](https://i.imgur.com/44jmym7.png)
   
