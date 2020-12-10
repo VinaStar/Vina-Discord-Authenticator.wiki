@@ -1,6 +1,54 @@
 ## Setting Config
 Open 'Node/configs/config.json' in a text-editor:  
+  
+- **debug**  
+*Show more informations in the Node console such as network requests.*  
 
+- **commandline**  
+*Enable the command line to see and controls the Node.*  
+
+- **locale**  
+*Set the language file to be loaded.*  
+
+- **port**  
+*Set the port for the websocket to connect to.*  
+
+- **reconnectDelay**  
+*Set the delay in which the Node should try to reconnect if FiveM server is down.*  
+
+- **server_id**  
+*Paste your server ID. (right click server and copy ID)*  
+
+- **channel_id**  
+*Paste your channel ID for live notifications. (right click channel and copy ID)*  
+
+- **bot_token**  
+*Paste your bot token. https://discord.com/developers/applications*  
+
+- **send_join_notification**  
+*Turn on/off notification when a player join the game server*  
+
+- **send_queued_notification**  
+*Turn on/off notification when a player get queued in the game server*  
+
+- **send_drop_notification**  
+*Turn on/off notification when a player leave the game server*  
+
+- **send_kick_notification**  
+*Turn on/off notification when a player get kicked from game server (with commandline)*  
+
+- **notification_join_color**  
+*The HEX color from join notification*  
+
+- **notification_queued_color**  
+*The HEX color from queued notification*  
+
+- **notification_drop_color**  
+*The HEX color from leaving notification*  
+
+- **notification_kick_color**  
+*The HEX color from kicked notification*  
+  
   
 ## Setting Ranks
 Open 'Node/configs/ranks.json' in a text-editor:  
