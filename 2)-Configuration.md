@@ -1,9 +1,12 @@
-# Setting Config.json  
+## Setting Config
+Open 'Node/configs/config.json' in a text-editor:  
+
   
+## Setting Ranks
+Open 'Node/configs/ranks.json' in a text-editor:  
+
   
-# Setting Ranks.json
-  
-  
-# Setting text/languages locale-en.json
-  
+## Setting text/languages
+Open 'Node/configs/locale-en.json' in a text-editor:  
+
   
