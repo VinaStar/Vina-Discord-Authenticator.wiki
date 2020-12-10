@@ -63,6 +63,7 @@ Set this role as an admin role (cannot be kicked and has ultimate priority)
 - **important**  
 Set this role as important (cannot be kicked unless forced by command, has priority over other lower ranks)  
   
+![](https://i.imgur.com/3RNWxBd.png)
   
 ## Setting text/languages
 Open 'Node/configs/locale-en.json' in a text-editor:  
