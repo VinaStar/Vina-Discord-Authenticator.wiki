@@ -36,5 +36,5 @@ Go to your Discord server settings:
 Go to the Roles tab and add the Roles you want:  
 ![](https://i.imgur.com/Ckzqimh.png)  
   
-Right click each Roles and copy the ID for later:
-![](https://i.imgur.com/JhetDsz.png)
+Right click each Roles and copy the ID for later:  
+![](https://i.imgur.com/JhetDsz.png)  
