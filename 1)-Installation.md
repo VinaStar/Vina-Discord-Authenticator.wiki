@@ -16,6 +16,7 @@ Extract the Node folder somewhere in your server directory (Location doesn't mat
   
 ## Install Node
 To run the Node you will need NodeJS installed on your machine [NodeJS](https://nodejs.org/en/)  
+For linux ubuntu user install nodejs https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-18-04  
 For windows users a start.bat file has been included in the Node folder.  
 Run the .bat file and it will install and run the Node.  
 
