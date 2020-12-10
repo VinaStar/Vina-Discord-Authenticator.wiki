@@ -53,7 +53,16 @@ Open 'Node/configs/config.json' in a text-editor:
 ## Setting Ranks
 Open 'Node/configs/ranks.json' in a text-editor:  
   
-
+You can see how Ranks are defined with the default ranks in the file:
+- **name**  
+Define a visible name for the rank.
+- **roleId**  
+Paste the discord role id for this rank.
+- **admin***
+Set this role as an admin role (cannot be kicked and has ultimate priority)
+- **important**  
+Set this role as important (cannot be kicked unless forced by command, has priority over other lower ranks)  
+  
   
 ## Setting text/languages
 Open 'Node/configs/locale-en.json' in a text-editor:  
