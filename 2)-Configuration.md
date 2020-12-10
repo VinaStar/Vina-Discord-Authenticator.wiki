@@ -38,16 +38,16 @@ Open 'Node/configs/config.json' in a text-editor:
 *Turn on/off notification when a player get kicked from game server (with commandline)*  
 
 - **notification_join_color**  
-*The HEX color from join notification*  
+*The HEX color for join notification*  
 
 - **notification_queued_color**  
-*The HEX color from queued notification*  
+*The HEX color for queued notification*  
 
 - **notification_drop_color**  
-*The HEX color from leaving notification*  
+*The HEX color for leaving notification*  
 
 - **notification_kick_color**  
-*The HEX color from kicked notification*  
+*The HEX color for kicked notification*  
   
   
 ## Setting Ranks
