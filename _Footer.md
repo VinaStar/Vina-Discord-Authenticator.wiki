@@ -1,0 +1,1 @@
+[Preparation](https://github.com/VinaStar/Vina-Discord-Authenticator/wiki/0%29-Preparation) | [Installation](https://github.com/VinaStar/Vina-Discord-Authenticator/wiki/1%29-Installation) | [Configuration](https://github.com/VinaStar/Vina-Discord-Authenticator/wiki/2%29-Configuration)
